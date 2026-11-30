@@ -455,8 +455,8 @@
                 var map = L.map('map').setView([35.92, 74.31], 9);
         
                 // Use CartoDB Dark Matter tiles for a much better dark theme fit!
-                L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-                    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+                L.tileLayer('https://basemap.queeniemella.cc/tiles/countries/{z}/{x}/{y}.png', {
+                    attribution: '&copy; OpenStreetMap contributors | Mella Basemap',
                 }).addTo(map);
         
                 // Group layer for buffers/markers
