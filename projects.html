@@ -91,6 +91,13 @@
                 </div>
                 <div class="project-card-body">
                     <p>An intelligent, interactive chatbot built entirely in Python using Streamlit, deployed seamlessly online for instant user query resolution and real-time responses.</p>
+                    <iframe
+                        id="atom-chat-frame"
+                        src="https://at0m-chat.streamlit.app/?embed=true"
+                        title="Atom AI chatbot"
+                        loading="lazy"
+                        allow="clipboard-read; clipboard-write">
+                    </iframe>
                 </div>
                 <div class="project-tags">
                     <span class="tag">Python</span>
@@ -99,6 +106,42 @@
                 </div>
                 <div class="project-card-footer">
                     <a href="https://at0m-chat.streamlit.app/" target="_blank" class="styled-button full-width"><i class="ph ph-arrow-square-out"></i> Chat Now</a>
+                </div>
+            </div>
+
+            <!-- Project: MaraGilgit Photo Map -->
+            <div class="project-card glass-panel fade-in scroll-element">
+                <div class="project-card-header">
+                    <div class="project-icon"><i class="ph ph-camera"></i></div>
+                    <h2>MaraGilgit Photo Map</h2>
+                </div>
+                <div class="project-card-body">
+                    <p>An interactive photo map showcasing places and imagery from Gilgit.</p>
+                </div>
+                <div class="project-tags">
+                    <span class="tag">Web Mapping</span>
+                    <span class="tag">Gilgit</span>
+                </div>
+                <div class="project-card-footer">
+                    <a href="https://maragilgit.netlify.app/" target="_blank" rel="noopener noreferrer" class="styled-button full-width"><i class="ph ph-arrow-square-out"></i> Explore Photo Map</a>
+                </div>
+            </div>
+
+            <!-- Project: Advanced Web Map -->
+            <div class="project-card glass-panel fade-in scroll-element">
+                <div class="project-card-header">
+                    <div class="project-icon"><i class="ph ph-map-trifold"></i></div>
+                    <h2>Advanced Web Map</h2>
+                </div>
+                <div class="project-card-body">
+                    <p>An interactive web mapping project with geospatial visualizations and map tools.</p>
+                </div>
+                <div class="project-tags">
+                    <span class="tag">Web GIS</span>
+                    <span class="tag">Interactive Maps</span>
+                </div>
+                <div class="project-card-footer">
+                    <a href="https://aahil-hassan.github.io/map/" target="_blank" rel="noopener noreferrer" class="styled-button full-width"><i class="ph ph-arrow-square-out"></i> Explore Web Map</a>
                 </div>
             </div>
 
@@ -151,6 +194,49 @@
             </div>
 
         </div>
+
+        <section class="map-gallery-section mt-4 mb-5">
+            <header class="page-header text-center">
+                <span class="badge badge-accent"><i class="ph ph-map-trifold"></i> Cartography</span>
+                <h2 class="gradient-text display-title">Selected Maps</h2>
+                <p class="subtitle mt-2">A selection of geospatial analysis and cartographic work.</p>
+            </header>
+            <div class="projects-grid map-gallery">
+                <article class="project-card glass-panel fade-in scroll-element">
+                    <div class="map-image-frame">
+                        <img class="map-preview" src="assets/maps/gilgit-dem.jpeg" alt="Digital elevation model of Gilgit District">
+                    </div>
+                    <div class="project-card-header">
+                        <h2>Digital Elevation Model of Gilgit</h2>
+                    </div>
+                    <div class="project-card-body">
+                        <p>Elevation and terrain visualization of Gilgit District, with 3D views.</p>
+                    </div>
+                </article>
+                <article class="project-card glass-panel fade-in scroll-element">
+                    <div class="map-image-frame">
+                        <img class="map-preview" src="assets/maps/freetown-urban-sprawl.png" alt="Urban sprawl map of Freetown, Sierra Leone">
+                    </div>
+                    <div class="project-card-header">
+                        <h2>Urban Sprawl of Freetown</h2>
+                    </div>
+                    <div class="project-card-body">
+                        <p>A multi-year map showing the changing urban footprint of Freetown, Sierra Leone.</p>
+                    </div>
+                </article>
+                <article class="project-card glass-panel fade-in scroll-element">
+                    <div class="map-image-frame">
+                        <img class="map-preview" src="assets/maps/ghizer-landslide-susceptibility.jpeg" alt="Landslide susceptibility map of Ghizer Valley">
+                    </div>
+                    <div class="project-card-header">
+                        <h2>Landslide Susceptibility of Ghizer Valley</h2>
+                    </div>
+                    <div class="project-card-body">
+                        <p>A susceptibility map classifying areas of low, medium, and high landslide risk.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
 
         <!-- Project 4: Interactive Map (Spans Full Width) -->
         <div class="project-card glass-panel fade-in scroll-element mt-4 mb-5">
@@ -261,6 +347,39 @@
                 .project-card-body {
                     padding: 20px 25px;
                     flex-grow: 1;
+                }
+
+                #atom-chat-frame {
+                    display: block;
+                    width: 100%;
+                    height: 560px;
+                    border: 1px solid rgba(255,255,255,0.1);
+                    border-radius: 12px;
+                    background: var(--bg-secondary);
+                }
+
+                .map-gallery-section {
+                    margin-top: 4rem;
+                }
+
+                .map-gallery .project-card-header {
+                    min-height: 88px;
+                }
+
+                .map-image-frame {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    height: 240px;
+                    padding: 12px;
+                    background: #fff;
+                }
+
+                .map-preview {
+                    display: block;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: contain;
                 }
                 
                 .custom-list {
